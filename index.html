@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rainforest Canopy - Wild Frontier</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-wrapper">
+
+        <header class="game-header">
+            <h1>WILD FRONTIER</h1>
+            <p>THE RAINFOREST EXPEDITION</p>
+        </header>
+
+        <main class="game-container">
+
+            <div class="hud">
+                <div class="hud-item">
+                    <span>CHAPTER</span>
+                    <strong id="level">01</strong>
+                </div>
+
+                <div class="hud-item">
+                    <span>GOLDEN SEEDS</span>
+                    <strong id="score">0 / 5</strong>
+                </div>
+
+                <div class="hud-item">
+                    <span>TIME</span>
+                    <strong id="timer">60</strong>
+                </div>
+
+                <div class="hud-item">
+                    <span>LIVES</span>
+                    <strong id="lives">♥ ♥ ♥</strong>
+                </div>
+            </div>
+
+            <canvas id="gameCanvas" width="900" height="520"></canvas>
+
+            <div class="bottom-bar">
+                <span>A / D OR ARROWS: MOVE</span>
+                <span>SPACE / W: JUMP</span>
+                <button id="restartBtn">RESTART [R]</button>
+            </div>
+
+            <div id="overlay" class="overlay">
+                <div class="overlay-content">
+
+                    <p class="eyebrow">A WILD FRONTIER ADVENTURE</p>
+
+                    <h2 id="overlayTitle">RAINFOREST<br>CANOPY</h2>
+
+                    <p id="overlayMessage">
+                        Journey through the forgotten wilderness.
+                        Collect golden seeds and survive the canopy.
+                    </p>
+
+                    <button id="startBtn" type="button">
+                        BEGIN EXPEDITION
+                    </button>
+
+                </div>
+            </div>
+
+        </main>
+
+        <footer>A FRONTIER EXPEDITION · EST. 1899</footer>
+
+    </div>
+
+    <script src="game.js"></script>
+
+</body>
+</html>
