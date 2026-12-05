@@ -277,3 +277,7 @@ button:disabled { opacity: .55; cursor: not-allowed; filter: grayscale(.25); }
 
 /* Improve overlay paragraph measure and spacing */
 .overlay-content p:not(.eyebrow) { max-width: 48ch; margin-left: auto; margin-right: auto; }
+
+
+/* Give the primary action extra emphasis */
+#startBtn { border-width: 2px; letter-spacing: 1px; box-shadow: 0 5px 0 #4a321c; }
