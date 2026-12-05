@@ -253,3 +253,7 @@ button { border-radius: 4px; font-size: 12px; letter-spacing: .5px; }
 
 /* Add depth to button hover feedback */
 button:hover { box-shadow: 0 4px 14px rgba(0,0,0,.28); transform: translateY(-1px); }
+
+
+/* Make button presses feel responsive */
+button:active { transform: translateY(1px) scale(.98); box-shadow: none; }
