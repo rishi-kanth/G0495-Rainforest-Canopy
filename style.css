@@ -261,3 +261,7 @@ button:active { transform: translateY(1px) scale(.98); box-shadow: none; }
 
 /* Clearly show disabled buttons */
 button:disabled { opacity: .55; cursor: not-allowed; filter: grayscale(.25); }
+
+
+/* Add a gentle blur behind overlays */
+.overlay { backdrop-filter: blur(3px); -webkit-backdrop-filter: blur(3px); }
