@@ -201,3 +201,7 @@ footer {
         letter-spacing: 3px;
     }
 }
+
+
+/* Improve text rendering */
+body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
