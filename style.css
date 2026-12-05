@@ -257,3 +257,7 @@ button:hover { box-shadow: 0 4px 14px rgba(0,0,0,.28); transform: translateY(-1p
 
 /* Make button presses feel responsive */
 button:active { transform: translateY(1px) scale(.98); box-shadow: none; }
+
+
+/* Clearly show disabled buttons */
+button:disabled { opacity: .55; cursor: not-allowed; filter: grayscale(.25); }
