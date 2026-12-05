@@ -269,3 +269,7 @@ button:disabled { opacity: .55; cursor: not-allowed; filter: grayscale(.25); }
 
 /* Add depth to the overlay panel */
 .overlay-content { border-radius: 6px; box-shadow: 0 18px 45px rgba(0,0,0,.42); }
+
+
+/* Make overlay eyebrow text distinct */
+.eyebrow { text-transform: uppercase; font-weight: 700; }
