@@ -290,3 +290,7 @@ footer { line-height: 1.7; text-transform: uppercase; }
 /* Gently reveal the game layout */
 .game-wrapper { animation: canopyFadeIn 500ms ease-out both; }
 @keyframes canopyFadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+
+
+/* Tune title spacing on narrow screens */
+@media (max-width: 600px) { .game-header h1 { letter-spacing: 2px; } }
