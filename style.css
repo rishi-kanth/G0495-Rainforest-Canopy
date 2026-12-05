@@ -298,3 +298,7 @@ footer { line-height: 1.7; text-transform: uppercase; }
 
 /* Prevent HUD items from squeezing on small phones */
 @media (max-width: 420px) { .hud { gap: 6px; padding: 11px 5px; } .hud-item strong { font-size: 12px; } }
+
+
+/* Respect visitors who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: .01ms !important; } }
