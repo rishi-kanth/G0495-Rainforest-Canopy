@@ -233,3 +233,7 @@ body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; 
 
 /* Refine HUD label hierarchy */
 .hud-item span { text-transform: uppercase; line-height: 1.4; }
+
+
+/* Add a gentle highlight to HUD values */
+.hud-item strong { text-shadow: 0 1px 8px rgba(198,154,82,.22); }
