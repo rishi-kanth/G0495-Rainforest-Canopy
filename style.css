@@ -241,3 +241,7 @@ body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; 
 
 /* Remove inline canvas baseline spacing */
 #gameCanvas { vertical-align: middle; }
+
+
+/* Improve bottom bar readability */
+.bottom-bar { line-height: 1.6; flex-wrap: wrap; }
