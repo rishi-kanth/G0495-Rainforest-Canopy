@@ -225,3 +225,7 @@ body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; 
 
 /* Add depth to the game frame */
 .game-container { border-radius: 8px; box-shadow: 0 0 0 3px #251b10, 0 18px 55px rgba(0,0,0,.65); }
+
+
+/* Give HUD items more breathing room */
+.hud { gap: 12px; align-items: center; }
