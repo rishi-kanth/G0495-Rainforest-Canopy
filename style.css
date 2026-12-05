@@ -281,3 +281,7 @@ button:disabled { opacity: .55; cursor: not-allowed; filter: grayscale(.25); }
 
 /* Give the primary action extra emphasis */
 #startBtn { border-width: 2px; letter-spacing: 1px; box-shadow: 0 5px 0 #4a321c; }
+
+
+/* Improve footer spacing and hierarchy */
+footer { line-height: 1.7; text-transform: uppercase; }
