@@ -229,3 +229,7 @@ body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; 
 
 /* Give HUD items more breathing room */
 .hud { gap: 12px; align-items: center; }
+
+
+/* Refine HUD label hierarchy */
+.hud-item span { text-transform: uppercase; line-height: 1.4; }
