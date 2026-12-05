@@ -221,3 +221,7 @@ body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; 
 
 /* Make keyboard navigation visible */
 :focus-visible { outline: 2px solid #e3c58c; outline-offset: 4px; }
+
+
+/* Add depth to the game frame */
+.game-container { border-radius: 8px; box-shadow: 0 0 0 3px #251b10, 0 18px 55px rgba(0,0,0,.65); }
