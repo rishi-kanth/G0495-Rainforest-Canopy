@@ -265,3 +265,7 @@ button:disabled { opacity: .55; cursor: not-allowed; filter: grayscale(.25); }
 
 /* Add a gentle blur behind overlays */
 .overlay { backdrop-filter: blur(3px); -webkit-backdrop-filter: blur(3px); }
+
+
+/* Add depth to the overlay panel */
+.overlay-content { border-radius: 6px; box-shadow: 0 18px 45px rgba(0,0,0,.42); }
